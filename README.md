@@ -1,0 +1,1 @@
+# simulador_infrarrojo.html
